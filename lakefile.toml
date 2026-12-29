@@ -1,5 +1,5 @@
 name = "jsp-000496-lean"
-defaultTargets = ["JSP000496"]
+defaultTargets = ["JSP000496", "JSP000496Solution"]
 
 [[require]]
 name = "mathlib"
@@ -8,3 +8,9 @@ rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
 
 [[lean_lib]]
 name = "JSP000496"
+
+[[lean_lib]]
+name = "JSP000496Challenge"
+
+[[lean_lib]]
+name = "JSP000496Solution"

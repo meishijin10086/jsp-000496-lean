@@ -1,0 +1,20 @@
+{
+  "challenge_module": "JSP000496Challenge",
+  "solution_module": "JSP000496Solution",
+  "theorem_names": [
+    "Erdos611.erdos_611_parts_i_disproved",
+    "Erdos611.erdos_611_parts_i_strict_disproved",
+    "Erdos611.erdos_611_parts_ii_complete",
+    "Erdos611.erdos_611.parts.ii",
+    "Erdos611.erdos_611_complete_resolution",
+    "Erdos611.erdos_611_complete_resolution_strict",
+    "Erdos611.erdos_611.variants.bollobas_erdos",
+    "Erdos611.erdos_611.variants.bollobas_erdos_sharp"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

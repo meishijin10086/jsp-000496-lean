@@ -1,15 +1,6 @@
-import JSP000496.Main
+module
 
-/-!
-# Verification & Axiom Audit Entrypoint (`JSP-000496` / Erdős Problem #611)
-
-Run:
-```sh
-lake build
-lake env lean Check.lean
-lake env leanchecker JSP000496
-```
--/
+public import JSP000496.Main
 
 #print axioms Erdos611.erdos_611_parts_i_disproved
 #print axioms Erdos611.erdos_611_parts_i_strict_disproved

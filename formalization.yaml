@@ -1,0 +1,68 @@
+version: "v0.4"
+
+project:
+  name: "Complete resolution of Erdős Problem #611 (linear clique transversals for graphs with large maximal cliques)"
+  description: >-
+    A complete, unconditional Lean 4 formalization resolving both parts of Erdős Problem #611
+    (posed by Erdős, Gallai, and Tuza in 1992) as well as the accompanying Bollobás–Erdős
+    threshold theorems. For a finite graph G on n vertices, let τ(G) denote the clique
+    transversal number (minimum number of vertices meeting every inclusion-maximal clique of
+    size at least 2). First, we refute Part (i) by proving that there exist constants c, ε > 0
+    and arbitrarily large graphs G on n vertices whose maximal cliques all have size at least
+    cn while τ(G) > εn, formalizing Adam Henriksson's three-stage probabilistic/algebraic
+    construction. Second, we resolve Part (ii) by proving that for every 0 < c < 1, the
+    minimal threshold k_c(n) such that every n-vertex graph whose maximal cliques all have
+    size at least k_c(n) satisfies τ(G) < (1 - c)n obeys k_c(n) = Θ(n). Third, we prove the
+    Bollobás–Erdős theorem that every graph whose maximal cliques all have size at least
+    n + 3 - 2√n satisfies τ(G) = 1, together with its sharpness at n = m^2 (m ≥ 2) via the
+    complement of the corona graph. All eight compared theorems match the verbatim statements
+    of FormalConjectures/ErdosProblems/611.lean and depend strictly on the standard Lean axioms
+    propext, Classical.choice, and Quot.sound.
+  authors: ["meishijin10086"]
+  responsible_maintainers: ["meishijin10086"]
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C69", "05C35"]
+
+sources:
+  - title: "Linear transversals for large maximal cliques"
+    authors: ["Adam Henriksson"]
+    id: "doi:10.5281/zenodo.24988604"
+    type: "paper"
+    location: "Zenodo record 24988604 (8 December 2026), Theorems 1 and 2"
+    relationship: formalizes
+    note: >-
+      Formalizes the three-stage graph construction disproving Erdős Problem #611 Part (i)
+      and the D-clique blowup amplification proving Part (ii) (k_c(n) = Θ(n)).
+    author_endorsement: "not-contacted"
+  - title: "Covering the cliques of a graph with vertices"
+    authors: ["Paul Erdős", "Tibor Gallai", "Zsolt Tuza"]
+    id: "doi:10.1016/0012-365X(92)90682-6"
+    type: "paper"
+    location: "Discrete Mathematics 108 (1992), 279-289, Problem 2, p. 280"
+    relationship: background
+    note: "Original formulation of Erdős Problem #611 and the Bollobás–Erdős threshold result."
+    author_endorsement: "not-contacted"
+
+automation:
+  methods:
+    - method: "agent"
+      models:
+        - "Google Gemini"
+      tool_setup: >-
+        Lean 4.36.0 with Mathlib (rev fc4f59e577feb1a4956671bc04ac18aaaf8cd842),
+        verified via lake build, #print axioms audit, and external leanchecker replay.
+  notes: >-
+    Developed and directed by meishijin10086 with AI assistance from Google Gemini for Lean 4
+    formalization and proof engineering. Every proof step is checked unconditionally by the
+    Lean 4 kernel with no sorry, admit, native_decide, or custom axioms.
+
+review:
+  status: "unchecked"
+  notes: >-
+    Mechanically verified locally with lake build, lake env lean Check.lean, and external
+    lake env leanchecker replay using only [propext, Classical.choice, Quot.sound].
+    No independent human editorial review of the formal statements is recorded prior to
+    Palomar submission.
